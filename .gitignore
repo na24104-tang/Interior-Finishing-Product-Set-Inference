@@ -1,0 +1,30 @@
+# Local environments and Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+node_modules/
+.env
+.env.*
+
+# Private local inputs and generated artifacts
+inputs/*
+tables/
+models/
+cache/
+logs/
+figures/
+baseline/
+*.joblib
+*.zip
+*.log
+/protocol.json
+/case_selection.json
+/figure_sources.json
+/source_manifest.json
+/update_manifest.json
+/deliverable_manifest.json
+/verification_results.csv
+/verification_summary.json
+/results_summary.txt
+/LOPO8_Summary.xlsx
